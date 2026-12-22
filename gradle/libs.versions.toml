@@ -12,7 +12,7 @@ composeMaterial3 = "1.13.0"
 composeMaterialIconsExtended = "1.7.3"
 jetbrainsKotlinAndroid = "2.5.0"
 ktlint = "15.0.1"
-material3 = "1.5.0-rc01"
+material3 = "1.6.0-alpha03"
 
 [libraries]
 accompanist-permissions = { module = "com.google.accompanist:accompanist-permissions", version.ref = "accompanistPermissions" }
